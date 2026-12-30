@@ -126,6 +126,16 @@ Source: [DHCP server settings](https://docs.fogproject.org/en/latest/1.6/install
 
 1. Prepare a reference PC with the operating system, updates and software. For Windows, turn off Fast Startup, and use Sysprep if the image will go to many PCs.
 2. In the FOG web page, create an **Image** entry.
+## 🖥️ FOG Login Page
+
+<p align="center">
+  <img src="fog-login.png" alt="FOG login page" width="600"/>
+</p>
+
+<p align="center">
+  <em>Figure: FOG web login page used in this project</em>
+</p>
+
 ### Default login
 
 | Username | Password |
