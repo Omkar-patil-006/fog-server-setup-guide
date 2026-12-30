@@ -129,7 +129,7 @@ Source: [DHCP server settings](https://docs.fogproject.org/en/latest/1.6/install
 ## 🖥️ FOG Login Page
 
 <p align="center">
-  <img src="fog-login.png" alt="FOG login page" width="600"/>
+  <img src="fog-login-Fog.png" alt="FOG login page" width="600"/>
 </p>
 
 <p align="center">
