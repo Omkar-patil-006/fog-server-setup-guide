@@ -143,6 +143,11 @@ Source: [DHCP server settings](https://docs.fogproject.org/en/latest/1.6/install
 | `fog` | `password` |
 
 > **Important:** change this password immediately after your first login.
+## 🖥️ FOG Dashboard
+
+<p align="center">
+  <img src="Dashboard.png" alt="FOG Dashboard" width="600"/>
+</p>
 3. Boot the reference PC from the network and choose **Perform Full Host Registration and Inventory**.
 4. In the web page, assign the image to that host.
 5. Select **Basic Tasks → Capture**, then reboot the PC from the network.
