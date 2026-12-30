@@ -126,6 +126,13 @@ Source: [DHCP server settings](https://docs.fogproject.org/en/latest/1.6/install
 
 1. Prepare a reference PC with the operating system, updates and software. For Windows, turn off Fast Startup, and use Sysprep if the image will go to many PCs.
 2. In the FOG web page, create an **Image** entry.
+### Default login
+
+| Username | Password |
+|---|---|
+| `fog` | `password` |
+
+> **Important:** change this password immediately after your first login.
 3. Boot the reference PC from the network and choose **Perform Full Host Registration and Inventory**.
 4. In the web page, assign the image to that host.
 5. Select **Basic Tasks → Capture**, then reboot the PC from the network.
